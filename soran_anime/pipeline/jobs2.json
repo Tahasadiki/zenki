@@ -1,0 +1,48 @@
+[
+ {
+  "name": "s03_closed",
+  "seed": 31,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s03_hayate_eyes.png",
+  "strength": 0.42,
+  "steps": 26,
+  "prompt": "1boy, silver hair, spiky hair, closed eyes, eyes closed, calm, serious, extreme close-up, face focus, wind, hair blowing, portrait"
+ },
+ {
+  "name": "s06_standoff_v601",
+  "seed": 601,
+  "w": 1536,
+  "h": 640,
+  "steps": 24,
+  "neg": "boat, close together, hugging, ",
+  "prompt": "1boy, 1girl, duel, facing each other, standing far apart, boy on left side, girl on right side, swords drawn, silver hair, red hair ponytail, wide shot, side view, shallow water, reflection, red torii in center background, sunset, purple clouds"
+ },
+ {
+  "name": "s06_standoff_v602",
+  "seed": 602,
+  "w": 1536,
+  "h": 640,
+  "steps": 24,
+  "neg": "boat, close together, hugging, ",
+  "prompt": "1boy, 1girl, duel, facing each other, standing far apart, boy on left side, girl on right side, swords drawn, silver hair, red hair ponytail, wide shot, side view, shallow water, reflection, red torii in center background, sunset, purple clouds"
+ },
+ {
+  "name": "s20_torii_v2501",
+  "seed": 2501,
+  "w": 1536,
+  "h": 640,
+  "steps": 24,
+  "neg": "humans, ",
+  "prompt": "no humans, scenery, giant red torii gate sliced in half diagonally, top half sliding off and falling, clean cut, debris, big water splash, flooded shrine, sunset, wide shot, dramatic"
+ },
+ {
+  "name": "s20_torii_v2502",
+  "seed": 2502,
+  "w": 1536,
+  "h": 640,
+  "steps": 24,
+  "neg": "humans, ",
+  "prompt": "no humans, scenery, giant red torii gate sliced in half diagonally, top half sliding off and falling, clean cut, debris, big water splash, flooded shrine, sunset, wide shot, dramatic"
+ }
+]

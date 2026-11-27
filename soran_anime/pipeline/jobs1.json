@@ -1,0 +1,185 @@
+[
+ {
+  "name": "s01_establish",
+  "prompt": "no humans, scenery, giant red torii in shallow water, flooded shrine, shallow water, reflection, sunset, orange and purple sky, water reflection, cherry blossoms, falling petals, distant mountains, stone lanterns, wide shot, dramatic clouds",
+  "seed": 11,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s02_hayate_back",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, from behind, standing in shallow water, holding katana, scarf blowing in wind, coat flowing, distant red torii, flooded shrine, shallow water, reflection, sunset, orange and purple sky, wide shot",
+  "seed": 21,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s03_hayate_eyes",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, extreme close-up, face focus, glowing eyes, serious, wind, hair blowing, sunset lighting, rim light, portrait",
+  "seed": 31,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s04_kurenai_face",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, close-up, face focus, smirk, glowing eyes, hair blowing, fire embers, sunset lighting, rim light, portrait",
+  "seed": 41,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s05_flame_blade",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, upper body, holding katana, flaming sword, fire, burning blade, embers, determined, dynamic angle, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 51,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s06_standoff",
+  "prompt": "2boys, 1girl, duel, two fighters facing each other far apart, standing in shallow water, red torii between them, flooded shrine, shallow water, reflection, sunset, orange and purple sky, silhouette, very wide shot, cinematic",
+  "seed": 61,
+  "w": 1536,
+  "h": 640,
+  "neg": "multiple people, crowd, "
+ },
+ {
+  "name": "s07_hayate_dash",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, running, dashing forward, katana, water splash, motion blur, speed lines, low angle, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 71,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s08_kurenai_dash",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, running, dashing forward, flaming sword, fire trail, water splash, speed lines, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 81,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s09_clash",
+  "prompt": "1boy, 1girl, sword clash, crossed swords, sparks, face to face, gritted teeth, silver hair boy in navy coat, red ponytail girl, fire and lightning, shockwave, water splash, dramatic, close-up, action",
+  "seed": 91,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s10a_slash",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, slashing, katana swing, blue slash arc, lightning, motion blur, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 101,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s10b_parry",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, blocking, parrying, flaming sword, sparks, gritted teeth, dynamic angle, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 111,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s10c_kick",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, spinning kick, high kick, hakama, fire, dynamic pose, action, motion blur, water splash, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 121,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s11_firewave",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, sword slash, giant crescent fire wave, fire, flames over water, explosion, dynamic pose, wide shot, action, sunset",
+  "seed": 131,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s12_leap",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, jumping high, midair, silhouette against sky, katana, coat flowing, storm clouds, dark sky, from below, wide shot",
+  "seed": 141,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s13_lightning",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, midair, raising katana to sky, lightning strike, electricity, blue lightning, glowing eyes, storm, dark clouds, from below, dramatic",
+  "seed": 151,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s14_fire_tornado",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, standing in water, fire tornado, pillar of fire around her, looking up, hair blowing, glowing eyes, holding flaming sword, night, storm, dramatic",
+  "seed": 161,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s15a_eye_h",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, extreme close-up, one eye, glowing blue eye, lightning reflected, electricity, intense",
+  "seed": 171,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s15b_eye_k",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, extreme close-up, one eye, glowing amber eye, fire reflected, flames, intense",
+  "seed": 181,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s16a_dive",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, diving down from sky, katana forward, blue lightning trail, speed lines, foreshortening, action, storm",
+  "seed": 191,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s16b_rise",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, leaping upward, upward slash, flaming sword, fire trail, from above, action, storm, water below",
+  "seed": 201,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s17_collision",
+  "prompt": "no humans, massive explosion, lightning and fire colliding, energy clash, shockwave, blinding light, storm clouds, water spray, epic",
+  "seed": 211,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s18_aftermath",
+  "prompt": "2people, back to back, far apart, standing in shallow water, steam, mist, sunset, after battle, silver haired swordsman sheathing sword, red haired girl, red torii, wide shot, cinematic",
+  "seed": 221,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s18b_sheath",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, sheathing sword, katana, eyes closed, calm, upper body, steam, mist, sunset, side view",
+  "seed": 231,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s19_broken",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, one knee, kneeling in water, broken sword, smile, tired, hair down over face, steam, sunset, sparks",
+  "seed": 241,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s20_torii_cut",
+  "prompt": "no humans, giant red torii cut in half, diagonal cut, sliding apart, falling, water splash, flooded shrine, sunset, wide shot",
+  "seed": 251,
+  "w": 1536,
+  "h": 640
+ },
+ {
+  "name": "s21_final",
+  "prompt": "no humans, scenery, flooded shrine at sunset, broken red torii, calm water, reflection, cherry blossoms, falling petals, golden light, very wide shot",
+  "seed": 261,
+  "w": 1536,
+  "h": 640
+ }
+]

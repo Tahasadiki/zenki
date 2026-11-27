@@ -1,0 +1,35 @@
+import json
+H = "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf"
+K = "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor"
+SET = "flooded shrine, shallow water, reflection, sunset, orange and purple sky"
+W, Hh = 1536, 640
+J = []
+def add(name, prompt, seed, **kw): J.append(dict(name=name, prompt=prompt, seed=seed, w=kw.pop('w', W), h=kw.pop('h', Hh), **kw))
+add('s01_establish', f"no humans, scenery, giant red torii in shallow water, {SET}, water reflection, cherry blossoms, falling petals, distant mountains, stone lanterns, wide shot, dramatic clouds", 11)
+add('s02_hayate_back', f"{H}, solo, from behind, standing in shallow water, holding katana, scarf blowing in wind, coat flowing, distant red torii, {SET}, wide shot", 21)
+add('s03_hayate_eyes', f"{H}, solo, extreme close-up, face focus, glowing eyes, serious, wind, hair blowing, sunset lighting, rim light, portrait", 31)
+add('s04_kurenai_face', f"{K}, solo, close-up, face focus, smirk, glowing eyes, hair blowing, fire embers, sunset lighting, rim light, portrait", 41)
+add('s05_flame_blade', f"{K}, solo, upper body, holding katana, flaming sword, fire, burning blade, embers, determined, dynamic angle, {SET}", 51)
+add('s06_standoff', f"2boys, 1girl, duel, two fighters facing each other far apart, standing in shallow water, red torii between them, {SET}, silhouette, very wide shot, cinematic", 61, neg="multiple people, crowd, ")
+add('s07_hayate_dash', f"{H}, solo, running, dashing forward, katana, water splash, motion blur, speed lines, low angle, dynamic pose, action, {SET}", 71)
+add('s08_kurenai_dash', f"{K}, solo, running, dashing forward, flaming sword, fire trail, water splash, speed lines, dynamic pose, action, {SET}", 81)
+add('s09_clash', f"1boy, 1girl, sword clash, crossed swords, sparks, face to face, gritted teeth, silver hair boy in navy coat, red ponytail girl, fire and lightning, shockwave, water splash, dramatic, close-up, action", 91)
+add('s10a_slash', f"{H}, solo, slashing, katana swing, blue slash arc, lightning, motion blur, dynamic pose, action, {SET}", 101)
+add('s10b_parry', f"{K}, solo, blocking, parrying, flaming sword, sparks, gritted teeth, dynamic angle, action, {SET}", 111)
+add('s10c_kick', f"{K}, solo, spinning kick, high kick, hakama, fire, dynamic pose, action, motion blur, water splash, {SET}", 121)
+add('s11_firewave', f"{K}, solo, sword slash, giant crescent fire wave, fire, flames over water, explosion, dynamic pose, wide shot, action, sunset", 131)
+add('s12_leap', f"{H}, solo, jumping high, midair, silhouette against sky, katana, coat flowing, storm clouds, dark sky, from below, wide shot", 141)
+add('s13_lightning', f"{H}, solo, midair, raising katana to sky, lightning strike, electricity, blue lightning, glowing eyes, storm, dark clouds, from below, dramatic", 151)
+add('s14_fire_tornado', f"{K}, solo, standing in water, fire tornado, pillar of fire around her, looking up, hair blowing, glowing eyes, holding flaming sword, night, storm, dramatic", 161)
+add('s15a_eye_h', f"{H}, solo, extreme close-up, one eye, glowing blue eye, lightning reflected, electricity, intense", 171)
+add('s15b_eye_k', f"{K}, solo, extreme close-up, one eye, glowing amber eye, fire reflected, flames, intense", 181)
+add('s16a_dive', f"{H}, solo, diving down from sky, katana forward, blue lightning trail, speed lines, foreshortening, action, storm", 191)
+add('s16b_rise', f"{K}, solo, leaping upward, upward slash, flaming sword, fire trail, from above, action, storm, water below", 201)
+add('s17_collision', f"no humans, massive explosion, lightning and fire colliding, energy clash, shockwave, blinding light, storm clouds, water spray, epic", 211)
+add('s18_aftermath', f"2people, back to back, far apart, standing in shallow water, steam, mist, sunset, after battle, silver haired swordsman sheathing sword, red haired girl, red torii, wide shot, cinematic", 221)
+add('s18b_sheath', f"{H}, solo, sheathing sword, katana, eyes closed, calm, upper body, steam, mist, sunset, side view", 231)
+add('s19_broken', f"{K}, solo, one knee, kneeling in water, broken sword, smile, tired, hair down over face, steam, sunset, sparks", 241)
+add('s20_torii_cut', f"no humans, giant red torii cut in half, diagonal cut, sliding apart, falling, water splash, flooded shrine, sunset, wide shot", 251)
+add('s21_final', f"no humans, scenery, flooded shrine at sunset, broken red torii, calm water, reflection, cherry blossoms, falling petals, golden light, very wide shot", 261)
+json.dump(J, open('jobs1.json','w'), indent=1)
+print(len(J))

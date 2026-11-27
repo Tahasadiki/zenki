@@ -1,0 +1,222 @@
+[
+ {
+  "name": "s09_clash_b1",
+  "prompt": "1boy, 1girl, sword clash, crossed swords, sparks, face to face, gritted teeth, silver hair boy in navy coat, red ponytail girl, fire and lightning, shockwave, water splash, dramatic, close-up, action",
+  "seed": 911,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s09_clash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s09_clash_b2",
+  "prompt": "1boy, 1girl, sword clash, crossed swords, sparks, face to face, gritted teeth, silver hair boy in navy coat, red ponytail girl, fire and lightning, shockwave, water splash, dramatic, close-up, action",
+  "seed": 912,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s09_clash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s05_flame_blade_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, upper body, holding katana, flaming sword, fire, burning blade, embers, determined, dynamic angle, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 511,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s05_flame_blade.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s05_flame_blade_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, upper body, holding katana, flaming sword, fire, burning blade, embers, determined, dynamic angle, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 512,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s05_flame_blade.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s13_lightning_b1",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, midair, raising katana to sky, lightning strike, electricity, blue lightning, glowing eyes, storm, dark clouds, from below, dramatic",
+  "seed": 1511,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s13_lightning.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s13_lightning_b2",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, midair, raising katana to sky, lightning strike, electricity, blue lightning, glowing eyes, storm, dark clouds, from below, dramatic",
+  "seed": 1512,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s13_lightning.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s14_fire_tornado_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, standing in water, fire tornado, pillar of fire around her, looking up, hair blowing, glowing eyes, holding flaming sword, night, storm, dramatic",
+  "seed": 1611,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s14_fire_tornado.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s14_fire_tornado_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, standing in water, fire tornado, pillar of fire around her, looking up, hair blowing, glowing eyes, holding flaming sword, night, storm, dramatic",
+  "seed": 1612,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s14_fire_tornado.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s11_firewave_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, sword slash, giant crescent fire wave, fire, flames over water, explosion, dynamic pose, wide shot, action, sunset",
+  "seed": 1311,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s11_firewave.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s11_firewave_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, sword slash, giant crescent fire wave, fire, flames over water, explosion, dynamic pose, wide shot, action, sunset",
+  "seed": 1312,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s11_firewave.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s17_collision_b1",
+  "prompt": "no humans, massive explosion, lightning and fire colliding, energy clash, shockwave, blinding light, storm clouds, water spray, epic",
+  "seed": 2111,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s17_collision.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s17_collision_b2",
+  "prompt": "no humans, massive explosion, lightning and fire colliding, energy clash, shockwave, blinding light, storm clouds, water spray, epic",
+  "seed": 2112,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s17_collision.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s07_hayate_dash_b1",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, running, dashing forward, katana, water splash, motion blur, speed lines, low angle, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 711,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s07_hayate_dash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s07_hayate_dash_b2",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, running, dashing forward, katana, water splash, motion blur, speed lines, low angle, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 712,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s07_hayate_dash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s08_kurenai_dash_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, running, dashing forward, flaming sword, fire trail, water splash, speed lines, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 811,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s08_kurenai_dash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s08_kurenai_dash_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, running, dashing forward, flaming sword, fire trail, water splash, speed lines, dynamic pose, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 812,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s08_kurenai_dash.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s10b_parry_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, blocking, parrying, flaming sword, sparks, gritted teeth, dynamic angle, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 1111,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s10b_parry.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s10b_parry_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, blocking, parrying, flaming sword, sparks, gritted teeth, dynamic angle, action, flooded shrine, shallow water, reflection, sunset, orange and purple sky",
+  "seed": 1112,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s10b_parry.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s16a_dive_b1",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, diving down from sky, katana forward, blue lightning trail, speed lines, foreshortening, action, storm",
+  "seed": 1911,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s16a_dive.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s16a_dive_b2",
+  "prompt": "1boy, silver hair, spiky hair, ice blue eyes, dark navy long coat, high collar, white scarf, solo, diving down from sky, katana forward, blue lightning trail, speed lines, foreshortening, action, storm",
+  "seed": 1912,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s16a_dive.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s16b_rise_b1",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, leaping upward, upward slash, flaming sword, fire trail, from above, action, storm, water below",
+  "seed": 2011,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s16b_rise.png",
+  "strength": 0.33,
+  "steps": 27
+ },
+ {
+  "name": "s16b_rise_b2",
+  "prompt": "1girl, long red hair, high ponytail, amber eyes, black sleeveless turtleneck, red sash, black hakama, red shoulder armor, solo, leaping upward, upward slash, flaming sword, fire trail, from above, action, storm, water below",
+  "seed": 2012,
+  "w": 1536,
+  "h": 640,
+  "init": "out/s16b_rise.png",
+  "strength": 0.33,
+  "steps": 27
+ }
+]
